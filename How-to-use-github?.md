@@ -18,3 +18,4 @@ Useful GitHub commands:
 * git remote -v - this will show your repository connections, eg. from the master to your fork repository
 * git remote add upstream https://github.com/dx-ted-emea/nether.git - this adds a upstream link between the repositories
 * git branch -d <name of branch> - deletes the branch
+* git pull <name of connection> <master repository>
