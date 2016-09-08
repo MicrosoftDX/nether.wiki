@@ -11,4 +11,10 @@ Preferably use powershell with git-posh to execute the git commands
 Useful GitHub commands:
 * git branch <name of your branch> - this will create a branch for you to work with
 * git checkout <name> - this will change your branch to the given branch name
-* git status - use this command as often as you can,  
+* git status - use this command as often as you can, it provides you with great insight
+* git add . - this will add all you changes to your local list of changes
+* git commit -m "Added feature <1>" - this will commit all your changes with some comments
+* git push - this will push all your changes to your github.com repository
+* git remote -v - this will show your repository connections, eg. from the master to your fork repository
+* git remote add upstream https://github.com/dx-ted-emea/nether.git - this adds a upstream link between the repositories
+* git branch -d <name of branch> - deletes the branch
