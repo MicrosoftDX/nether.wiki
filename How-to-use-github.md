@@ -1,6 +1,6 @@
 This is a short description about how we use GitHub for the Nether project. We have agreed upon the following:
 
-* The master branch is in github.com/dx-ted-emea/nether
+* The master branch is in github.com/MicrosoftDX/nether
 * We you start developing for nether you fork from the master branch to your own GitHub environment
 * For each feature/bug you are working on you create a branch of your fork
 * When you done with your work you create a pull request for the master branch
