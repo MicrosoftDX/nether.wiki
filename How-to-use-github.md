@@ -16,6 +16,6 @@ Useful GitHub commands:
 * git commit -m "Added feature [1]" - this will commit all your changes with some comments
 * git push - this will push all your changes to your github.com repository
 * git remote -v - this will show your repository connections, eg. from the master to your fork repository
-* git remote add upstream https://github.com/dx-ted-emea/nether.git - this adds a upstream link between the repositories
+* git remote add upstream https://github.com/MicrosoftDX/nether.git - this adds a upstream link between the repositories
 * git branch -d [name of branch] - deletes the branch
 * git pull [name of connection] [master repository]
