@@ -6,9 +6,10 @@ If you're just looking to find out whether a feature is likely to end up in Neth
 
 In order to manage issue priority in GitHub, we use :
 
-* Up-for-Grab - contains issues which are small but important improvements that are ready for grab
-* Next Backlog - contains issues which are ready to be worked on
-* Future Backlog - contains issues which aren't ready to be worked on yet
+* [Up-for-Grab](https://github.com/MicrosoftDX/nether/issues?q=is%3Aopen+is%3Aissue+label%3Aup-for-grabs) - contains issues which are small but important improvements that are ready for grab
+* [Next Backlog](https://github.com/MicrosoftDX/nether/issues?q=is%3Aopen+is%3Aissue+milestone%3AM2) - contains issues which are ready to be worked on as part of the current milestone
+* [Future Backlog](https://github.com/MicrosoftDX/nether/issues?q=is%3Aopen+is%3Aissue+milestone%3AM3) - contains issues which aren't ready to be worked on yet
+
 The idea is that any issue in the Current or Next backlog can be picked up and worked on. If the PR gets merged, the code goes out in the next release. We ask developers to pick up issues (particularly any bugs) in the Current Backlog as a priority. The roadmap is a public guide to which features are most important for the next release, but this only covers features, not technical improvements or bug fixes.
 
 # General Focus
