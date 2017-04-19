@@ -9,7 +9,8 @@ There are some bugs and features which clearly belong together as a group, and s
 
 ## Player Management
 
-aaa
+* [List of features](https://github.com/MicrosoftDX/nether/issues?q=is%3Aopen+is%3Aissue+milestone%3AM3+label%3A%22Player+Management%22+label%3AFeature)
+* [List of bugs](https://github.com/MicrosoftDX/nether/issues?q=is%3Aopen+is%3Aissue+milestone%3AM3+label%3A%22Player+Management%22+label%3ABug)
 
 ## Leader Board
 
