@@ -4,7 +4,7 @@ There are some bugs and features which clearly belong together as a group, and s
 
 ## Identity
 
-aaa
+[List of Identity features](https://github.com/MicrosoftDX/nether/issues?q=is%3Aopen+is%3Aissue+label%3AIdentity+label%3AFeature)
 
 ## Player Management
 
@@ -12,7 +12,7 @@ aaa
 
 ## Leader Board
 
-[List of Identity features](https://github.com/MicrosoftDX/nether/issues?q=is%3Aopen+is%3Aissue+label%3AIdentity)
+
 
 ## Analytics
 
