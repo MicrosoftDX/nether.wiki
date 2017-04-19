@@ -14,6 +14,6 @@ The idea is that any issue in the Current or Next backlog can be picked up and w
 
 # General Focus
 
-The current general focus of the project is on shipping user-facing features, as described in the blog post Road to 0.6.
+The current general focus of the project is on shipping features which are asked by our partners.
 
-The plan is to ship as many of the user facing features as possible up until early 2015, and then switch our focus from user-facing features to 'customisation', meaning improving on the theme API, adding OAuth to the API, and getting a first version of Apps (and the dashboard) into the wild.
+The plan is to ship as many of the partner required features as possible up until mid 2017, and then switch our focus from improving the existing core functionality to new features like achievements, match making and more
