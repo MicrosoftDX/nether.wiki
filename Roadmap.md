@@ -1,6 +1,6 @@
 The Roadmap aims to set out when certain features will appear. It reduces in clarity the further we go into the future, and is constantly being added to as we move forward.
 
-If you're just looking to find out whether a feature is likely to end up in Netheror not, then take a look at the planned features page. It's just a list, but we're adding more detail to it as we go.
+If you're just looking to find out whether a feature is likely to end up in Nether or not, then take a look at the [planned features](https://github.com/MicrosoftDX/nether/wiki/Planned-Features) page. It's just a list, but we're adding more detail to it as we go.
 
 # GitHub Backlogs
 
