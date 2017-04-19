@@ -19,8 +19,8 @@ There are some bugs and features which clearly belong together as a group, and s
 
 ## Analytics
 
-* [List of features](https://github.com/MicrosoftDX/nether/issues?q=is%3Aopen+is%3Aissue+label%3AIdentity+label%3AFeature)
-* [List of bugs](https://github.com/MicrosoftDX/nether/issues?q=is%3Aopen+is%3Aissue+label%3AIdentity+label%3ABug)
+* [List of features](https://github.com/MicrosoftDX/nether/issues?q=is%3Aopen+is%3Aissue+label%3AAnalytics+label%3AFeature)
+* [List of bugs](https://github.com/MicrosoftDX/nether/issues?q=is%3Aopen+is%3Aissue+label%3AAnalytics+label%3ABug)
 
 ## Client SDKs
 
